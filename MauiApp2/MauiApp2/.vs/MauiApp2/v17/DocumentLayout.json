@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\projects\\mobileapplication\\mauiapp2\\mauiapp2\\pagemodels\\managemetapagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:pagemodels\\managemetapagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\projects\\mobileapplication\\mauiapp2\\mauiapp2\\pagemodels\\mainpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:pagemodels\\mainpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\projects\\mobileapplication\\mauiapp2\\mauiapp2\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\projects\\mobileapplication\\mauiapp2\\mauiapp2\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\projects\\mobileapplication\\mauiapp2\\mauiapp2\\resources\\fonts\\fluentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:resources\\fonts\\fluentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\projects\\mobileapplication\\mauiapp2\\mauiapp2\\pagemodels\\iprojecttaskpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:pagemodels\\iprojecttaskpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\projects\\mobileapplication\\mauiapp2\\mauiapp2\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\projects\\mobileapplication\\mauiapp2\\mauiapp2\\resources\\styles\\appstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:resources\\styles\\appstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageMetaPageModel.cs",
+              "DocumentMoniker": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\PageModels\\ManageMetaPageModel.cs",
+              "RelativeDocumentMoniker": "PageModels\\ManageMetaPageModel.cs",
+              "ToolTip": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\PageModels\\ManageMetaPageModel.cs",
+              "RelativeToolTip": "PageModels\\ManageMetaPageModel.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:48:23.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPageModel.cs",
+              "DocumentMoniker": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\PageModels\\MainPageModel.cs",
+              "RelativeDocumentMoniker": "PageModels\\MainPageModel.cs",
+              "ToolTip": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\PageModels\\MainPageModel.cs",
+              "RelativeToolTip": "PageModels\\MainPageModel.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:48:12.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProjectTaskPageModel.cs",
+              "DocumentMoniker": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\PageModels\\IProjectTaskPageModel.cs",
+              "RelativeDocumentMoniker": "PageModels\\IProjectTaskPageModel.cs",
+              "ToolTip": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\PageModels\\IProjectTaskPageModel.cs",
+              "RelativeToolTip": "PageModels\\IProjectTaskPageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:48:09.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FluentUI.cs",
+              "DocumentMoniker": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\Resources\\Fonts\\FluentUI.cs",
+              "RelativeDocumentMoniker": "Resources\\Fonts\\FluentUI.cs",
+              "ToolTip": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\Resources\\Fonts\\FluentUI.cs",
+              "RelativeToolTip": "Resources\\Fonts\\FluentUI.cs",
+              "ViewState": "AgIAAHQeAAAAAAAAAAAAAMUCAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:42:40.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "GlobalUsings.cs",
+              "ToolTip": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\GlobalUsings.cs",
+              "RelativeToolTip": "GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:42:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:42:11.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppStyles.xaml",
+              "DocumentMoniker": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\Resources\\Styles\\AppStyles.xaml",
+              "RelativeDocumentMoniker": "Resources\\Styles\\AppStyles.xaml",
+              "ToolTip": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\Resources\\Styles\\AppStyles.xaml",
+              "RelativeToolTip": "Resources\\Styles\\AppStyles.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T19:40:16.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Projects\\MobileApplication\\MauiApp2\\MauiApp2\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:16:46.982Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

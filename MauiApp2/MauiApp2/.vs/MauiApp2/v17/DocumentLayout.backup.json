@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\malim\\source\\repos\\MauiApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\pagemodels\\projectdetailpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:pagemodels\\projectdetailpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\pagemodels\\managemetapagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:pagemodels\\managemetapagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\pagemodels\\mainpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:pagemodels\\mainpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\pagemodels\\iprojecttaskpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:pagemodels\\iprojecttaskpagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\resources\\fonts\\fluentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:resources\\fonts\\fluentui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|c:\\users\\malim\\source\\repos\\mauiapp2\\resources\\styles\\appstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0C9D9B35-BBD2-433D-8369-73399C7EB105}|MauiApp2.csproj|solutionrelative:resources\\styles\\appstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectDetailPageModel.cs",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\PageModels\\ProjectDetailPageModel.cs",
+              "RelativeDocumentMoniker": "PageModels\\ProjectDetailPageModel.cs",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\PageModels\\ProjectDetailPageModel.cs",
+              "RelativeToolTip": "PageModels\\ProjectDetailPageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:48:30.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageMetaPageModel.cs",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\PageModels\\ManageMetaPageModel.cs",
+              "RelativeDocumentMoniker": "PageModels\\ManageMetaPageModel.cs",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\PageModels\\ManageMetaPageModel.cs",
+              "RelativeToolTip": "PageModels\\ManageMetaPageModel.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:48:23.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPageModel.cs",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\PageModels\\MainPageModel.cs",
+              "RelativeDocumentMoniker": "PageModels\\MainPageModel.cs",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\PageModels\\MainPageModel.cs",
+              "RelativeToolTip": "PageModels\\MainPageModel.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:48:12.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProjectTaskPageModel.cs",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\PageModels\\IProjectTaskPageModel.cs",
+              "RelativeDocumentMoniker": "PageModels\\IProjectTaskPageModel.cs",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\PageModels\\IProjectTaskPageModel.cs",
+              "RelativeToolTip": "PageModels\\IProjectTaskPageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:48:09.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FluentUI.cs",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\Resources\\Fonts\\FluentUI.cs",
+              "RelativeDocumentMoniker": "Resources\\Fonts\\FluentUI.cs",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\Resources\\Fonts\\FluentUI.cs",
+              "RelativeToolTip": "Resources\\Fonts\\FluentUI.cs",
+              "ViewState": "AgIAAHQeAAAAAAAAAAAAAMUCAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:42:40.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\GlobalUsings.cs",
+              "RelativeToolTip": "GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:42:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:42:11.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\Resources\\Styles\\AppStyles.xaml",
+              "RelativeDocumentMoniker": "Resources\\Styles\\AppStyles.xaml",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\Resources\\Styles\\AppStyles.xaml",
+              "RelativeToolTip": "Resources\\Styles\\AppStyles.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T19:40:16.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\malim\\source\\repos\\MauiApp2\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\malim\\source\\repos\\MauiApp2\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T19:16:46.982Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
